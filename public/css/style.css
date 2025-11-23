@@ -1,0 +1,99 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: hsl(0, 0%, 0%);
+  color: hsl(0, 0%, 95%);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: fit-content;
+  height: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: linear-gradient(0deg, hsl(0, 0%, 5%) 95%, hsl(0, 0%, 10%));
+  margin: 1rem;
+  padding: 1rem;
+  border: 1px solid hsl(0, 0%, 30%);
+  border-radius: 1rem;
+}
+
+h1 {
+  text-align: center;
+}
+
+p {
+  color: hsl(0, 0%, 70%);
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+input {
+  background-color: hsl(0, 0%, 10%);
+  color: hsl(0, 0%, 95%);
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding: 0.6rem 1rem;
+  outline: none;
+  border: 1px solid hsl(0, 0%, 30%);
+  border-radius: 1.5rem;
+}
+
+button {
+  background-color: hsl(0, 0%, 10%);
+  color: hsl(0, 0%, 95%);
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem 0.7rem 1rem;
+  border: 1px solid hsl(0, 0%, 30%);
+  border-radius: 0.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+  transform: scale(102.5%);
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(92.5%);
+}
+
+.task {
+  display: flex;
+  flex: 1;
+  color: hsl(200, 100%, 70%);
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.functionalities {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+  bottom: 0;
+  background: linear-gradient(0deg, hsl(0, 0%, 5%) 95%, hsl(0, 0%, 10%));
+  gap: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid hsl(0, 0%, 30%);
+  border-radius: 1rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.functionalities:hover {
+  background: linear-gradient(0deg, hsl(0, 0%, 5%), hsl(0, 0%, 10%));
+  transform: scale(102.5%);
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,131 @@
+//root
+$text-color: hsl(0, 0%, 95%);
+$text-color-muted: hsl(0, 0%, 70%);
+$text-color-accent: hsl(200, 100%, 70%);
+$bg-dark: hsl(0, 0%, 0%);
+$bg: hsl(0, 0%, 5%);
+$bg-light: hsl(0, 0%, 10%);
+$border-color: hsl(0, 0%, 30%);
+$gradient: linear-gradient(0deg, $bg 95%, $bg-light);
+$gradient-hover: linear-gradient(0deg, $bg, $bg-light);
+
+//mixins
+@mixin default-border {
+	border: 1px solid $border-color;
+}
+@mixin default-margin-padding {
+	margin-top: 1rem;
+	margin-bottom: 1rem;
+	padding: 1rem;
+}
+@mixin default-margin {
+	margin-top: 1rem;
+	margin-bottom: 1rem;
+}
+@mixin default-padding {
+	padding: 1rem;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+
+	height: 100vh;
+
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+	background-color: $bg-dark;
+	color: $text-color;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	position: relative;
+
+	width: fit-content;
+	height: 500px;
+	max-height: 80vh;
+	overflow-y: auto;
+
+	background: $gradient;
+
+	margin: 1rem;
+	@include default-padding;
+
+	@include default-border;
+	border-radius: 1rem;
+}
+
+h1 {
+	text-align: center;
+}
+
+p {
+	color: $text-color-muted;
+	@include default-margin;
+}
+
+input {
+	background-color: $bg-light;
+	color: $text-color;
+
+	@include default-margin;
+	padding: 0.6rem 1rem;
+	outline: none;
+
+	@include default-border;
+	border-radius: 1.5rem;
+}
+
+button {
+	background-color: $bg-light;
+	color: $text-color;
+
+	@include default-margin;
+	padding: 0.5rem 1rem 0.7rem 1rem;
+
+	@include default-border;
+	border-radius: 0.5rem;
+	transition: all 0.3s ease-in-out;
+}
+button:hover {
+	transform: scale(102.5%);
+	cursor: pointer;
+}
+button:active {
+	transform: scale(92.5%);
+}
+
+.task {
+	display: flex;
+	flex: 1;
+
+	color: $text-color-accent;
+
+	@include default-margin-padding;
+	overflow-y: auto;
+}
+
+.functionalities {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: sticky;
+	bottom: 0;
+
+	background: $gradient;
+
+	gap: 1rem;
+	@include default-margin-padding;
+
+	@include default-border;
+	border-radius: 1rem;
+
+	transition: all 0.3s ease-in-out;
+}
+.functionalities:hover {
+	background: $gradient-hover;
+	transform: scale(102.5%);
+}
